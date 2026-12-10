@@ -1,0 +1,1 @@
+# epson-waste-ink-pad-reset-mac-windows

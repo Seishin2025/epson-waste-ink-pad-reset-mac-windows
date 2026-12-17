@@ -3,93 +3,134 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Epson Waste Ink Pad Counter Reader &amp; E-11 Reset for Mac (Apple Silicon) &amp; Windows 11 — InkDiag Studio v3.3</title>
-  <meta name="description" content="Free USB waste ink pad counter reader and E-11 'Ink Pad Needs Service' / 'End of Service Life' troubleshooting reference for 216 Epson EcoTank printers on macOS (M1-M4 &amp; Intel) and Windows 10/11.">
+  <title>Epson Waste Ink Pad Counter Reader, Error Code Decoder &amp; E-11 Reset (Mac M1–M4 &amp; Win 11) — InkDiag Studio v3.4.0</title>
+  <meta name="description" content="100% Free USB waste ink pad counter reader, live @BDC ST2 error code decoder (E-11, 034004, 000041, 0x97, blinking red LEDs) &amp; surgical EEPROM reset for 710 Epson printers on Apple-notarized macOS (M1-M4 &amp; Intel) and Windows 10/11.">
+  <link rel="canonical" href="https://inkdiag.com/en/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "InkDiag Studio v3.4.0",
+    "operatingSystem": "Windows 10, Windows 11, macOS 12 Monterey, macOS 13 Ventura, macOS 14 Sonoma, macOS 15 Sequoia",
+    "applicationCategory": "UtilitiesApplication",
+    "downloadUrl": [
+      "https://apps.microsoft.com/detail/9NQSJWRV9NCW",
+      "https://inkdiag.com/download/windows?lang=en",
+      "https://inkdiag.com/download/macos?lang=en"
+    ],
+    "offers": {
+      "@type": "Offer",
+      "price": "0.00",
+      "priceCurrency": "USD",
+      "description": "100% Free USB Waste-Ink Counter Reader, @BDC ST2 Error Decoder, Page Odometer & Workshop Work Orders"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Seishin Team SRL",
+      "url": "https://inkdiag.com"
+    }
+  }
+  </script>
   <style>
-    :root { --bg:#0f172a; --card:#1e293b; --accent:#0ea5e9; --text:#f8fafc; --muted:#94a3b8; }
+    :root { --bg:#0f172a; --card:#1e293b; --accent:#0ea5e9; --ok:#10b981; --text:#f8fafc; --muted:#94a3b8; }
     body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
-    .wrap { max-width:960px; margin:0 auto; padding:40px 20px 64px; }
+    .wrap { max-width:1020px; margin:0 auto; padding:40px 20px 64px; }
     .badge { display:inline-block; background:rgba(14,165,233,.15); color:#38bdf8; border:1px solid rgba(56,189,248,.35); border-radius:999px; padding:4px 14px; font-size:13px; font-weight:600; }
     h1 { font-size:32px; line-height:1.25; margin:16px 0 12px; }
-    h2 { font-size:22px; margin:32px 0 12px; color:#e2e8f0; }
+    h2 { font-size:22px; margin:28px 0 12px; color:#e2e8f0; }
     p, li { color:#cbd5e1; }
     .cta-row { display:flex; flex-wrap:wrap; gap:12px; margin:24px 0 32px; }
     .btn { display:inline-block; padding:12px 20px; border-radius:10px; font-weight:700; text-decoration:none; font-size:15px; }
     .btn-primary { background:var(--accent); color:#fff; }
     .btn-store { background:#2563eb; color:#fff; }
-    .btn-mac { background:#334155; color:#fff; border:1px solid #475569; }
+    .btn-mac { background:#111827; color:#6ee7b7; border:1px solid #34d399; }
+    .btn-err { background:#334155; color:#fff; border:1px solid #475569; }
     .card { background:var(--card); border:1px solid #334155; border-radius:14px; padding:20px 24px; margin-bottom:20px; }
     table { width:100%; border-collapse:collapse; margin-top:12px; font-size:14px; }
     th, td { text-align:left; padding:10px 12px; border-bottom:1px solid #334155; }
     th { color:#38bdf8; }
     a { color:#38bdf8; }
-    .lang-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:10px; margin-top:12px; }
+    code { background:#0f172a; padding:2px 6px; border-radius:5px; color:#6ee7b7; }
+    .lang-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(215px,1fr)); gap:10px; margin-top:12px; }
     .lang-grid a { display:block; background:#0f172a; border:1px solid #334155; padding:10px 14px; border-radius:8px; text-decoration:none; font-weight:600; }
     footer { margin-top:44px; font-size:12px; color:var(--muted); border-top:1px solid #1e293b; padding-top:20px; }
   </style>
 </head>
 <body>
   <div class="wrap">
-    <span class="badge">InkDiag Studio v3.3 • Windows 10/11 &amp; Apple-Notarized macOS (M1–M4 &amp; Intel)</span>
-    <h1>Epson "Ink Pad Is at the End of Its Service Life" &amp; Error E-11 — Free USB Counter Reader &amp; Reset Reference</h1>
-    <p>When an EcoTank printer locks up with <strong>"A printer's ink pad is at the end of its service life"</strong>, <strong>Error E-11 ("An ink pad needs service")</strong>, or alternating <strong>flashing red ink and paper lights</strong>, always read the exact Main &amp; Platen waste-ink counter percentages via USB for free before purchasing any key or replacing parts.</p>
+    <span class="badge">InkDiag Studio v3.4.0 • 710 Epson Models (654 Write-Verified) • Windows 10/11 &amp; Apple-Notarized macOS M1–M4</span>
+    <h1>Epson "Ink Pad Needs Service" (Error E-11), Blinking Red Lights &amp; Live USB Fault Decoder</h1>
+    <p>When an Epson printer stops with <strong>"Service Required: A printer's ink pad is at the end of its service life"</strong>, <strong>Error E-11 / E-12</strong>, <strong>2 blinking red LEDs</strong>, or hardware codes like <strong>034004, 000041, 031006, 0x97, E-01, W-01</strong>, read the exact Main &amp; Borderless pad percentages and live <code>@BDC ST2</code> fault register <strong>100% free over USB</strong> before buying any key.</p>
 
     <div class="cta-row">
-      <a class="btn btn-primary" href="https://inkdiag.com/en/downloads">⬇ Official Windows &amp; Mac Downloads (Free USB Check)</a>
-      <a class="btn btn-store" href="https://apps.microsoft.com/detail/9NQSJWRV9NCW">🪟 Get on Microsoft Store</a>
-      <a class="btn btn-mac" href="https://inkdiag.com/en/macos-epson-ink-pad-reset">🍎 macOS Apple Silicon (iWIC Alternative)</a>
+      <a class="btn btn-primary" href="https://inkdiag.com/en/downloads">⬇ Free Windows &amp; Mac Download ($0 USB Check)</a>
+      <a class="btn btn-store" href="https://apps.microsoft.com/detail/9NQSJWRV9NCW">🪟 Official Microsoft Store</a>
+      <a class="btn btn-mac" href="https://inkdiag.com/en/macos-epson-ink-pad-reset">🍎 macOS M1–M4 Notarized</a>
+      <a class="btn btn-err" href="https://inkdiag.com/en/errors">⚡ All 20 Error Codes &amp; LEDs →</a>
     </div>
 
     <div class="card">
-      <h2>Step-by-Step Troubleshooting Guides</h2>
+      <h2>Top Searched EcoTank Models — v3.4.0 Capability Matrix (654 Write-Verified + 56 Free Read-Only)</h2>
+      <table>
+        <thead>
+          <tr><th>Printer Model</th><th>Common Lockout Symptom</th><th>InkDiag Studio v3.4.0 Support</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><a href="https://inkdiag.com/en/models/epson-ecotank-et-2800">EcoTank ET-2800</a> / <a href="https://inkdiag.com/en/models/epson-ecotank-et-2803">ET-2803</a></td><td>US Crafter &amp; Sublimation E-11</td><td><strong>✅ Write-Verified Surgical Reset</strong> + Free USB % Read</td></tr>
+          <tr><td><a href="https://inkdiag.com/en/models/epson-ecotank-et-2850">EcoTank ET-2850</a> / <a href="https://inkdiag.com/en/models/epson-ecotank-et-2760">ET-2760</a></td><td>E-11 / E-12 Main &amp; Platen</td><td><strong>✅ Write-Verified Surgical Reset</strong> + Free USB % Read</td></tr>
+          <tr><td><a href="https://inkdiag.com/en/models/epson-ecotank-et-2720">EcoTank ET-2720</a> / <a href="https://inkdiag.com/en/models/epson-ecotank-et-4800">ET-4800</a></td><td>E-11 Ink pad needs service</td><td><strong>✅ Write-Verified Surgical Reset</strong> + Free USB % Read</td></tr>
+          <tr><td><a href="https://inkdiag.com/en/models/epson-ecotank-et-2810">EcoTank ET-2810</a> / <a href="https://inkdiag.com/en/models/epson-ecotank-et-2820">ET-2820</a></td><td>Red LEDs / E-11 LCD Lockout</td><td><strong>✅ Write-Verified Surgical Reset</strong> + Free USB % Read</td></tr>
+          <tr><td><a href="https://inkdiag.com/en/models/epson-ecotank-l3250">EcoTank L3250</a> / <a href="https://inkdiag.com/en/models/epson-ecotank-l3270">L3270</a> / <a href="https://inkdiag.com/en/models/epson-ecotank-l3280">L3280</a></td><td>2 Red Lights Alternating / E-11</td><td><strong>✅ Write-Verified Surgical Reset</strong> + Free USB % Read</td></tr>
+          <tr><td><a href="https://inkdiag.com/en/models/epson-ecotank-l3150">EcoTank L3150</a> / <a href="https://inkdiag.com/en/models/epson-ecotank-l3210">L3210</a> / <a href="https://inkdiag.com/en/models/epson-ecotank-l4260">L4260</a></td><td>End of Service Life</td><td><strong>✅ Write-Verified Surgical Reset</strong> + Free USB % Read</td></tr>
+          <tr><td><a href="https://inkdiag.com/en/models/epson-ecotank-et-3850">EcoTank ET-3850</a> / <a href="https://inkdiag.com/en/models/epson-ecotank-et-4850">ET-4850</a> / <a href="https://inkdiag.com/en/models/epson-ecotank-l3550">L3550</a></td><td>W-12 Chipped Box (T04D1 / C9344)</td><td>🧰 Swap Chipped Box ($0 software key) + Free USB Odometer</td></tr>
+        </tbody>
+      </table>
+      <p style="margin-top:12px;"><a href="https://inkdiag.com/en/supported-models">Browse the full 710-Model Compatibility Directory →</a></p>
+    </div>
+
+    <div class="card">
+      <h2>Instant Epson Error Code &amp; Blinking Red LED Guides</h2>
       <ul>
-        <li><a href="https://inkdiag.com/en/epson-service-required-waste-ink-pad-counter-reset">How to Fix "A Printer's Ink Pad Is at the End of Its Service Life" (2026 Guide)</a></li>
-        <li><a href="https://inkdiag.com/en/epson-e-11-error-reset">Epson Error E-11 "Ink Pad Needs Service" — Sublimation &amp; EcoTank Fix</a></li>
-        <li><a href="https://inkdiag.com/en/macos-epson-ink-pad-reset">Reset Epson Waste Ink Pad on Mac (M1/M2/M3/M4 Sequoia &amp; Sonoma)</a></li>
-        <li><a href="https://inkdiag.com/en/epson-flashing-red-lights-service-required">Epson Red Ink &amp; Paper Lights Flashing Alternately — Won't Print</a></li>
-        <li><a href="https://inkdiag.com/en/wic-reset-adjprog-alternative">Clean-Room EU Alternative to WIC Reset Utility, iWIC &amp; Leaked AdjProg</a></li>
-        <li><a href="https://inkdiag.com/en/free-waste-ink-counter-reader">100% Free USB Waste Ink Pad Counter Reader ($0 Pre-Check)</a></li>
-        <li><a href="https://inkdiag.com/en/supported-models">Full 216 EcoTank Model Compatibility Catalog (126 Write-Verified + 90 Free Read-Only)</a></li>
+        <li><a href="https://inkdiag.com/en/errors/e-11-ink-pad-needs-service"><strong>Error E-11:</strong> "An ink pad needs service" — Free USB Check &amp; Surgical Reset</a></li>
+        <li><a href="https://inkdiag.com/en/errors/e-12-borderless-ink-pad"><strong>Error E-12:</strong> Borderless Printing Platen Ink Pad Full</a></li>
+        <li><a href="https://inkdiag.com/en/errors/two-red-lights-blinking-alternately"><strong>2 Red Lights Blinking Alternately</strong> (L3250, L3150, L3210, L3270, ET-2810)</a></li>
+        <li><a href="https://inkdiag.com/en/errors/two-red-lights-blinking-simultaneously"><strong>2 Red Lights Blinking Simultaneously</strong> — Counter Lockout vs. Carriage Jam</a></li>
+        <li><a href="https://inkdiag.com/en/errors/power-cleaning-ink-pad-full"><strong>Power Cleaning Jumped Pad to 100%</strong> (+15–25% per flush)</a></li>
+        <li><a href="https://inkdiag.com/en/errors/w-12-w-13-maintenance-box"><strong>Error W-12 / W-13:</strong> Chipped Maintenance Box (T04D1 / C9344 / C9345 — $0 Key)</a></li>
+        <li><a href="https://inkdiag.com/en/errors/error-034004"><strong>Error 034004:</strong> CR Linear Encoder Strip Cleaning ($0 Hardware Fix — Do Not Buy Key!)</a></li>
+        <li><a href="https://inkdiag.com/en/errors/error-000041-000043"><strong>Error 000041 / 000043:</strong> PF Rotary Encoder &amp; Rear Feed Sensor ($0 Fix)</a></li>
+        <li><a href="https://inkdiag.com/en/errors/error-031006-031008"><strong>Error 031006 / 031008:</strong> Printhead FFC Ribbon &amp; Mainboard Fuse F1 ($0 Fix)</a></li>
+        <li><a href="https://inkdiag.com/en/errors/error-0x97"><strong>Error 0x97:</strong> Mainboard Piezo Driver Discharge Procedure ($0 Fix)</a></li>
+        <li><a href="https://inkdiag.com/en/errors/error-e-02-100016"><strong>Scanner Error E-02 / 100016:</strong> CIS Flat Ribbon Cable Reseat ($0 Fix)</a></li>
+        <li><a href="https://inkdiag.com/en/errors/all-lights-flashing-epson"><strong>All Lights Flashing Together:</strong> Live USB @BDC ST2 Fault Unmasking</a></li>
       </ul>
     </div>
 
     <div class="card">
-      <h2>Popular EcoTank Models — Direct Diagnostic &amp; Reset Pages</h2>
-      <table>
-        <thead>
-          <tr><th>Model</th><th>Common Symptom</th><th>InkDiag v3.3 Support</th></tr>
-        </thead>
-        <tbody>
-          <tr><td><a href="https://inkdiag.com/en/models/epson-ecotank-et-2720">EcoTank ET-2720</a></td><td>E-11 Ink pad needs service</td><td>Write-Verified Reset + Free USB % Read</td></tr>
-          <tr><td><a href="https://inkdiag.com/en/models/epson-ecotank-et-2810">EcoTank ET-2810</a></td><td>Red lights blinking / Service Required</td><td>Write-Verified Reset + Free USB % Read</td></tr>
-          <tr><td><a href="https://inkdiag.com/en/models/epson-ecotank-et-2820">EcoTank ET-2820</a> / <a href="https://inkdiag.com/nl/models/epson-ecotank-et-2825">ET-2825</a></td><td>E-11 LCD Lockout</td><td>Write-Verified Reset + Free USB % Read</td></tr>
-          <tr><td><a href="https://inkdiag.com/en/models/epson-ecotank-et-4800">EcoTank ET-4800</a></td><td>E-11 Ink pad needs service</td><td>Write-Verified Reset + Free USB % Read</td></tr>
-          <tr><td><a href="https://inkdiag.com/en/models/epson-ecotank-l3250">EcoTank L3250</a> / <a href="https://inkdiag.com/en/models/epson-ecotank-l3251">L3251</a> / <a href="https://inkdiag.com/en/models/epson-ecotank-l3256">L3256</a></td><td>Alternating Red Ink &amp; Paper LEDs</td><td>Write-Verified Reset + Free USB % Read</td></tr>
-          <tr><td><a href="https://inkdiag.com/en/models/epson-ecotank-l3210">EcoTank L3210</a> / <a href="https://inkdiag.com/en/models/epson-ecotank-l3150">L3150</a></td><td>End of Service Life</td><td>Write-Verified Reset + Free USB % Read</td></tr>
-          <tr><td><a href="https://inkdiag.com/en/models/epson-ecotank-l3260">EcoTank L3260</a> / <a href="https://inkdiag.com/en/models/epson-ecotank-l5290">L5290</a></td><td>Error E-11</td><td>Write-Verified Reset + Free USB % Read</td></tr>
-          <tr><td><a href="https://inkdiag.com/en/models/epson-ecotank-et-2800">EcoTank ET-2800</a> / <a href="https://inkdiag.com/en/models/epson-ecotank-et-2803">ET-2803</a> / <a href="https://inkdiag.com/en/models/epson-ecotank-et-2760">ET-2760</a></td><td>US Crafter / Sublimation E-11</td><td>100% Free Read-Only USB Diagnostics ($0)</td></tr>
-          <tr><td><a href="https://inkdiag.com/en/models/epson-ecotank-et-2850">EcoTank ET-2850</a> / <a href="https://inkdiag.com/en/models/epson-ecotank-et-3850">ET-3850</a></td><td>Maintenance Box T04D1 Full</td><td>Chipped T04D1 Box + Free USB Diagnostics ($0)</td></tr>
-        </tbody>
-      </table>
-    </div>
-
-    <div class="card">
-      <h2>International Guides</h2>
+      <h2>16 Native International Diagnostics &amp; Error Directories</h2>
       <div class="lang-grid">
-        <a href="https://inkdiag.com/en/">🇺🇸 English — InkDiag Studio</a>
-        <a href="https://inkdiag.com/de/epson-service-required-waste-ink-pad-counter-reset">🇩🇪 Deutsch — Tintenkissen Reset</a>
-        <a href="https://inkdiag.com/nl/epson-service-required-waste-ink-pad-counter-reset">🇳🇱 Nederlands — Inktkussen Reset</a>
-        <a href="https://inkdiag.com/es/epson-service-required-waste-ink-pad-counter-reset">🇪🇸 Español — Reset Almohadillas</a>
-        <a href="https://inkdiag.com/fr/epson-service-required-waste-ink-pad-counter-reset">🇫🇷 Français — Tampon Encreur</a>
-        <a href="https://inkdiag.com/pt/epson-service-required-waste-ink-pad-counter-reset">🇧🇷 Português — Almofada de Tinta</a>
-        <a href="https://inkdiag.com/it/epson-service-required-waste-ink-pad-counter-reset">🇮🇹 Italiano — Tampone Inchiostro</a>
-        <a href="https://inkdiag.com/pl/epson-service-required-waste-ink-pad-counter-reset">🇵🇱 Polski — Reset Pampersa</a>
+        <a href="https://inkdiag.com/en/errors">🇺🇸 English — Error Codes &amp; Reset</a>
+        <a href="https://inkdiag.com/de/errors">🇩🇪 Deutsch — Fehlercodes &amp; Reset</a>
+        <a href="https://inkdiag.com/es/errors">🇪🇸 Español — Códigos de Error</a>
+        <a href="https://inkdiag.com/pt/errors">🇧🇷 Português — Códigos de Erro</a>
+        <a href="https://inkdiag.com/fr/errors">🇫🇷 Français — Codes d'Erreur</a>
+        <a href="https://inkdiag.com/it/errors">🇮🇹 Italiano — Codici Errore</a>
+        <a href="https://inkdiag.com/pl/errors">🇵🇱 Polski — Kody Błędów</a>
+        <a href="https://inkdiag.com/nl/errors">🇳🇱 Nederlands — Foutcodes</a>
+        <a href="https://inkdiag.com/hu/errors">🇭🇺 Magyar — Hibakódok &amp; Reset</a>
+        <a href="https://inkdiag.com/ro/errors">🇷🇴 Română — Coduri Eroare</a>
+        <a href="https://inkdiag.com/tr/errors">🇹🇷 Türkçe — Hata Kodları</a>
+        <a href="https://inkdiag.com/cs/errors">🇨🇿 Čeština — Chybové Kódy</a>
+        <a href="https://inkdiag.com/sv/errors">🇸🇪 Svenska — Felkoder</a>
+        <a href="https://inkdiag.com/ja/errors">🇯🇵 日本語 — エラーコード診断</a>
+        <a href="https://inkdiag.com/ko/errors">🇰🇷 한국어 — 오류 코드 진단</a>
+        <a href="https://inkdiag.com/ar/errors">🇸🇦 العربية — رموز الأخطاء</a>
       </div>
     </div>
 
     <footer>
-      Published by SEISHIN TEAM S.R.L. • <a href="https://github.com/Seishin2025/epson-waste-ink-pad-reset-mac-windows">GitHub Repository &amp; Releases</a> • <a href="https://inkdiag.com/en/">inkdiag.com</a><br>
-      Independent diagnostics software. Epson® and EcoTank® are registered trademarks of Seiko Epson Corporation; InkDiag Studio is not affiliated with or endorsed by Seiko Epson Corporation.
+      Published by SEISHIN TEAM S.R.L. (EU • CUI 29043905 • D-U-N-S 503402528) • <a href="https://github.com/Seishin2025/epson-waste-ink-pad-reset-mac-windows">GitHub Repository</a> • <a href="https://inkdiag.com/en/">inkdiag.com</a><br>
+      Independent clean-room diagnostics software. Epson® and EcoTank® are registered trademarks of Seiko Epson Corporation; InkDiag Studio is not affiliated with or endorsed by Seiko Epson Corporation.
     </footer>
   </div>
 </body>

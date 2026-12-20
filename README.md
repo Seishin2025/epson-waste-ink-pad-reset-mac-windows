@@ -1,15 +1,24 @@
-# InkDiag Studio v3.4.0 — Epson Waste Ink Pad Counter Reader, Error Code Decoder & E-11 Reset (macOS Apple Silicon M1–M4 & Windows 11)
+# InkDiag Studio v3.4.5 — Epson Waste Ink Pad Counter Reader, Error Code Decoder & E-11 Reset (macOS Apple Silicon M1–M4 & Windows 11)
 
 [![Official Website](https://img.shields.io/badge/Website-inkdiag.com-0ea5e9?style=for-the-badge)](https://inkdiag.com/en/)
 [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Free_Download-2563eb?style=for-the-badge&logo=microsoft)](https://apps.microsoft.com/detail/9NQSJWRV9NCW)
 [![macOS Notarized](https://img.shields.io/badge/macOS_12--15-Apple_Notarized_(M1--M4_%26_Intel)-111827?style=for-the-badge&logo=apple)](https://inkdiag.com/en/macos-epson-ink-pad-reset)
-[![Windows 10/11](https://img.shields.io/badge/Windows_10_%2F_11-Authenticode_Signed_x64-0284c7?style=for-the-badge&logo=windows)](https://inkdiag.com/en/downloads)
+[![Windows 10/11](https://img.shields.io/badge/Windows_10_%2F_11-Azure_Trusted_Signing_x64-0284c7?style=for-the-badge&logo=windows)](https://inkdiag.com/en/downloads)
 [![Error Codes](https://img.shields.io/badge/Epson_Error_Codes-20_Live_Guides-10b981?style=for-the-badge)](https://inkdiag.com/en/errors)
 
-**InkDiag Studio v3.4.0** is an independent, 100% clean-room European USB waste-ink pad diagnostics, live `@BDC ST2` fault decoder, 100% free Repair Shop Work Order ERP, Counter Sentinel, and 4-Gate Zero-Brick surgical EEPROM calibration studio for **710 Epson printers (654 Write-Verified + 56 Free Read-Only)** on **Windows 10/11 (`x64`)** and **Apple-notarized macOS 12–15 (`Apple Silicon M1/M2/M3/M4` & Intel Universal2)**.
+**InkDiag Studio v3.4.5** is an independent, 100% clean-room European USB waste-ink pad diagnostics, live `@BDC ST2` fault decoder, 100% free Repair Shop Work Order ERP, Counter Sentinel, and 4-Gate Zero-Brick surgical EEPROM calibration studio for **710+ Epson printers (654 Write-Verified + 56 Free Read-Only)** on **Windows 10/11 (`x64`)** and **Apple-notarized macOS 12–15 (`Apple Silicon M1/M2/M3/M4` & Intel Universal2)** in **32 native languages**.
 
 Built in the EU by **Seishin Team SRL** as a clean, malware-free modern alternative to legacy Windows-only utilities (`WIC Reset Utility` / leaked `AdjProg`) and broken 32-bit/Intel Mac tools (`iWIC`):  
 👉 [Clean-Room EU Alternative to WIC Reset, iWIC & Leaked AdjProg](https://inkdiag.com/en/wic-reset-adjprog-alternative)
+
+---
+
+## 🏠 3-Step Plain-Language Home & Office USB Guide (`v3.4.5`)
+
+Not a tech expert? No problem — **InkDiag Studio v3.4.5** is 100% USB-first with zero confusing Wi-Fi/network prompts:
+1. **Connect with a USB cable:** Plug a standard USB printer cable directly between your Epson printer and your Mac or Windows PC (Wi-Fi/AirPrint cannot read or reset waste-ink EEPROM counters).
+2. **Check your real counter for `$0`:** Open InkDiag Studio and click **Check Printer**. In 3 seconds you see the exact Main Pad & Borderless Platen percentages — and if your model (`ET-3850`, `ET-4850`, `L3550`, `L6270`, `L8050`) uses a replaceable chipped maintenance box (`C9344` / `T04D1`), the app warns you honestly so you **never buy an unnecessary software key**.
+3. **Copy & Paste unlock (only after pad service):** Clean or replace the physical waste-ink sponge pad first, then paste your emailed license key (`Copy–Paste`) to restore printing safely with an automatic pre-reset EEPROM backup.
 
 ---
 
@@ -24,7 +33,7 @@ Or download the direct Apple-notarized `.zip` bundle: **[inkdiag.com/download/ma
 
 ### 🪟 Windows 10 / 11 (`x64` — Zero SmartScreen)
 - **Official Microsoft Store (1-Click Install):** **[apps.microsoft.com/detail/9NQSJWRV9NCW](https://apps.microsoft.com/detail/9NQSJWRV9NCW)** (`winget install 9NQSJWRV9NCW`)
-- **Direct Authenticode-Signed `.exe` Installer (`SEISHIN TEAM S.R.L.`):** **[inkdiag.com/download/windows](https://inkdiag.com/download/windows?lang=en)**
+- **Direct Microsoft Azure Trusted-Signed `.exe` Installer (`SEISHIN TEAM S.R.L.`):** **[inkdiag.com/download/windows](https://inkdiag.com/download/windows?lang=en)**
 
 ---
 
@@ -52,24 +61,24 @@ Not every blinking red light requires a paid reset key! Browse our full **[20-Co
 
 ---
 
-## 📥 Official Checksum-Verified Packages (`v3.4.0`)
+## 📥 Official Checksum-Verified Packages (`v3.4.5` / `v3.4.5.0`)
 
 | Platform | Official Package | SHA-256 / Certificate Verification |
 | :--- | :--- | :--- |
 | **Windows 10 / 11 (Microsoft Store)** | [**Get InkDiag on Microsoft Store**](https://apps.microsoft.com/detail/9NQSJWRV9NCW) | Microsoft Certified (`9NQSJWRV9NCW`) |
-| **Windows 10 / 11 (`x64` Standalone `.exe`)** | [**InkDiag_Studio_v3.4.0.0_Setup_Windows_x64.exe**](https://inkdiag.com/download/windows?lang=en) | Authenticode: `SEISHIN TEAM S.R.L.`<br>`SHA-256: 3fff7109412ef232d9032a6d3ac0053dde22ef155f5e7510c4add0b21ebf334b` |
-| **macOS 12–15 (`M1–M4` & Intel Universal2)** | [**InkDiag_Studio_v3.4.0_macOS.zip**](https://inkdiag.com/download/macos?lang=en) | Apple Developer ID & Notarized<br>`SHA-256: 0eb633237446c78ac2fed327590533f048311ba51f5b4ba95a93a3072e4ca58f` |
+| **Windows 10 / 11 (`x64` Standalone `.exe`)** | [**InkDiag_Studio_v3.4.5.0_Setup_Windows_x64.exe**](https://inkdiag.com/download/windows?lang=en) | Microsoft Azure Trusted Signing: `SEISHIN TEAM S.R.L.`<br>`SHA-256: 09dd4f4df85dde31dc80946dc485cb4657bab0b76781e2c28d248d7eb3dec7c9` |
+| **macOS 12–15 (`M1–M4` & Intel Universal2)** | [**InkDiag_Studio_v3.4.5_macOS.zip**](https://inkdiag.com/download/macos?lang=en) | Apple Developer ID & Notarized<br>`SHA-256: f1efd68ed42b6a88fd1a690dedd4ffd9f1d76a4109c8ae0e59167b97ee876992` |
 
 🎥 **Watch 45-Second Real Hardware Reset Proof (`1080p60` Live USB Capture on Epson L3270):**  
 👉 [YouTube — Epson 2 Red Lights Blinking / Error E-11? 45s USB Fix (Win & Mac)](https://www.youtube.com/watch?v=lxqT9ScKPfI)
 
 ---
 
-## 🖨️ Top Searched EcoTank Compatibility Matrix (`710` Models — `654` Write-Verified!)
+## 🖨️ Top Searched EcoTank Compatibility Matrix (`710+` Models — `654` Write-Verified!)
 
-👉 Search all **710 compatible Epson models**: **[inkdiag.com/en/supported-models](https://inkdiag.com/en/supported-models)**
+👉 Search all compatible Epson models: **[inkdiag.com/en/supported-models](https://inkdiag.com/en/supported-models)**
 
-| Epson Model | Region / Common Use | Typical Symptom | InkDiag Studio `v3.4.0` Support |
+| Epson Model | Region / Common Use | Typical Symptom | InkDiag Studio `v3.4.5` Support |
 | :--- | :--- | :--- | :--- |
 | **[EcoTank ET-2800](https://inkdiag.com/en/models/epson-ecotank-et-2800) / [ET-2803](https://inkdiag.com/en/models/epson-ecotank-et-2803)** | US #1 Home & Sublimation | `E-11: Ink pad needs service` | ✅ **Write-Verified Surgical Reset** + Free USB `%` Read |
 | **[EcoTank ET-2850](https://inkdiag.com/en/models/epson-ecotank-et-2850) / [ET-2760](https://inkdiag.com/en/models/epson-ecotank-et-2760)** | US / CA / EU Duplex | `E-11` / `E-12` Borderless & Main | ✅ **Write-Verified Surgical Reset** + Free USB `%` Read |

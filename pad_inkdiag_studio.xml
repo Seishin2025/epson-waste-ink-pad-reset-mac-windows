@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<XML_DIZ_INFO>
+  <MASTER_PAD_VERSION_INFO>
+    <MASTER_PAD_VERSION>3.11</MASTER_PAD_VERSION>
+    <MASTER_PAD_EDITOR>Seishin Team SRL PAD Generator</MASTER_PAD_EDITOR>
+    <MASTER_PAD_INFO>Portable Application Description (PAD) for InkDiag Studio</MASTER_PAD_INFO>
+  </MASTER_PAD_VERSION_INFO>
+  <Company_Info>
+    <Company_Name>Seishin Team SRL</Company_Name>
+    <Address_1>European Union (Romania, CUI 29043905, D-U-N-S 503402528)</Address_1>
+    <Country>Romania</Country>
+    <Company_WebSite_URL>https://inkdiag.com/en/</Company_WebSite_URL>
+    <Contact_Info>
+      <Author_First_Name>Seishin</Author_First_Name>
+      <Author_Last_Name>Team SRL</Author_Last_Name>
+      <Author_Email>info@inkdiag.com</Author_Email>
+      <Contact_First_Name>Seishin</Contact_First_Name>
+      <Contact_Last_Name>Support</Contact_Last_Name>
+      <Contact_Email>info@inkdiag.com</Contact_Email>
+    </Contact_Info>
+    <Support_Info>
+      <Sales_Email>info@inkdiag.com</Sales_Email>
+      <Support_Email>info@inkdiag.com</Support_Email>
+      <General_Email>info@inkdiag.com</General_Email>
+    </Support_Info>
+  </Company_Info>
+  <Program_Info>
+    <Program_Name>InkDiag Studio</Program_Name>
+    <Program_Version>3.4.5.0</Program_Version>
+    <Program_Release_Month>12</Program_Release_Month>
+    <Program_Release_Day>20</Program_Release_Day>
+    <Program_Release_Year>2026</Program_Release_Year>
+    <Program_Cost_Dollars>8.99</Program_Cost_Dollars>
+    <Program_Type>Freeware</Program_Type>
+    <Program_Release_Status>Major Update</Program_Release_Status>
+    <Program_Install_Support>Install and Uninstall</Program_Install_Support>
+    <Program_OS_Support>Win10,Win10 x64,Win11,Mac OS X</Program_OS_Support>
+    <Program_Language>English,German,French,Spanish,Italian,Portuguese,Dutch,Polish,Romanian,Hungarian,Japanese,Korean,Arabic</Program_Language>
+    <Program_System_Requirements>Windows 10/11 (x64) or macOS 12+ (Apple Silicon M1-M4 &amp; Intel Universal2) and USB printer cable</Program_System_Requirements>
+    <Program_Category_Class>System Utilities::System Maintenance</Program_Category_Class>
+    <File_Info>
+      <File_Size_Bytes>17167272</File_Size_Bytes>
+      <File_Size_K>16765</File_Size_K>
+      <File_Size_MB>16.4</File_Size_MB>
+    </File_Info>
+  </Program_Info>
+  <Program_Descriptions>
+    <English>
+      <Keywords>epson,ecotank,waste ink pad,ink pad reset,error E-11,error 034004,wic reset alternative,macos,windows 11,printer diagnostics</Keywords>
+      <Char_Desc_45>Free Epson USB ink pad counter &amp; error reader</Char_Desc_45>
+      <Char_Desc_80>Free Epson USB waste-ink pad counter reader, error decoder &amp; safe E-11 reset.</Char_Desc_80>
+      <Char_Desc_250>Free USB waste-ink pad counter reader, live @BDC ST2 hardware error code decoder &amp; surgical E-11 reset for 713 Epson printers on Microsoft-signed Windows 10/11 and Apple-notarized macOS (M1-M4 &amp; Intel) in 32 native languages.</Char_Desc_250>
+      <Char_Desc_450>InkDiag Studio v3.4.5 is a Microsoft Azure Trusted-Signed (Windows 10/11 x64) and Apple-Notarized (macOS 12+ Universal2) USB diagnostics utility for 713 Epson printers. Read exact Main Pad and Borderless Platen saturation percentages and live @BDC ST2 hardware error codes (E-11, 034004, 000041, 0x97) 100% free ($0), detect chipped maintenance box models (C9344/T04D1) honestly, and calibrate counters safely with automatic JSON EEPROM backup.</Char_Desc_450>
+      <Char_Desc_2000>InkDiag Studio v3.4.5 is an independent European clean-room USB maintenance and diagnostics suite developed by Seishin Team SRL for 713 Epson EcoTank, Expression (XP), WorkForce (WF), and Stylus printers on Windows 10/11 (x64, Microsoft Azure Trusted Signing &amp; Microsoft Store 9NQSJWRV9NCW) and macOS 12+ (Apple Silicon M1-M4 &amp; Intel Universal2, Apple Developer ID Notarized). Connect via standard USB cable to read exact Main Absorber and Borderless Platen saturation percentages, total page odometers, and live IEEE 1284.4 @BDC ST2 hardware error registers (E-11, E-12, 034004, 000041, 031006, 0x97, E-01, W-01) completely free ($0) before purchasing anything. InkDiag Studio automatically identifies models equipped with replaceable chipped maintenance boxes (ET-3850, ET-4850, L3550, L6270, L8050 — C9344/T04D1) so users never buy an unnecessary software reset key, and provides 4-gate surgical EEPROM calibration with automatic JSON backup across 32 native languages.</Char_Desc_2000>
+    </English>
+  </Program_Descriptions>
+  <Web_Info>
+    <Application_URLs>
+      <Application_Info_URL>https://inkdiag.com/en/</Application_Info_URL>
+      <Application_Order_URL>https://inkdiag.com/en/#pricing</Application_Order_URL>
+      <Application_Screenshot_URL>https://inkdiag.com/assets/guide/step_02_free_eeprom_read_1080.webp</Application_Screenshot_URL>
+      <Application_Icon_URL>https://inkdiag.com/assets/logo.png</Application_Icon_URL>
+      <Application_XML_File_URL>https://raw.githubusercontent.com/Seishin2025/epson-waste-ink-pad-reset-mac-windows/main/pad_inkdiag_studio.xml</Application_XML_File_URL>
+    </Application_URLs>
+    <Download_URLs>
+      <Primary_Download_URL>https://inkdiag.com/download/windows?lang=en</Primary_Download_URL>
+      <Secondary_Download_URL>https://apps.microsoft.com/detail/9NQSJWRV9NCW</Secondary_Download_URL>
+      <Additional_Download_URL_1>https://inkdiag.com/download/macos?lang=en</Additional_Download_URL_1>
+    </Download_URLs>
+  </Web_Info>
+</XML_DIZ_INFO>

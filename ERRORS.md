@@ -1,4 +1,4 @@
-# Epson Error Codes & Blinking Red Lights — IEEE 1284.4 `@BDC ST2` Reference (`InkDiag Studio v3.4.0`)
+# Epson Error Codes & Blinking Red Lights — IEEE 1284.4 `@BDC ST2` Reference (`InkDiag Studio v3.4.5`)
 
 Complete engineering reference distinguishing **EEPROM Waste-Ink Counter Lockouts** (`E-11`, `E-12`, `2 Red LEDs Alternating`) from **Chipped Maintenance Box alerts** (`W-12 / T04D1 / C9344`) and **`$0` Mechanical / Optical / Mainboard Faults** (`034004`, `000041`, `031006`, `0x97`, `E-01`, `E-02`, `W-01`, `All LEDs Flashing`).
 

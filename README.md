@@ -3,6 +3,8 @@
 [![Official Website](https://img.shields.io/badge/Website-inkdiag.com-0ea5e9?style=for-the-badge)](https://inkdiag.com/en/)
 [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Free_Download-2563eb?style=for-the-badge&logo=microsoft)](https://apps.microsoft.com/detail/9NQSJWRV9NCW)
 [![macOS Notarized](https://img.shields.io/badge/macOS_12--15-Apple_Notarized_(M1--M4_%26_Intel)-111827?style=for-the-badge&logo=apple)](https://inkdiag.com/en/macos-epson-ink-pad-reset)
+[![Uptodown macOS](https://img.shields.io/badge/Uptodown_Mac-Verified_Clean-00a88f?style=for-the-badge)](https://inkdiag-studio.en.uptodown.com/mac)
+[![SaaSHub](https://img.shields.io/badge/SaaSHub-WIC_Reset_Alternative-f59e0b?style=for-the-badge)](https://www.saashub.com/inkdiag-studio)
 [![Windows 10/11](https://img.shields.io/badge/Windows_10_%2F_11-Azure_Trusted_Signing_x64-0284c7?style=for-the-badge&logo=windows)](https://inkdiag.com/en/downloads)
 [![Error Codes](https://img.shields.io/badge/Epson_Error_Codes-20_Live_Guides-10b981?style=for-the-badge)](https://inkdiag.com/en/errors)
 
@@ -29,7 +31,7 @@ Not a tech expert? No problem — **InkDiag Studio v3.4.5** is 100% USB-first wi
 brew tap Seishin2025/inkdiag https://github.com/Seishin2025/epson-waste-ink-pad-reset-mac-windows
 brew install --cask inkdiag-studio
 ```
-Or download the direct Apple-notarized `.zip` bundle: **[inkdiag.com/download/macos](https://inkdiag.com/download/macos?lang=en)**
+Or download the direct Apple-notarized `.zip` bundle: **[inkdiag.com/download/macos](https://inkdiag.com/download/macos?lang=en)** • Official mirror: **[Uptodown macOS (`inkdiag-studio.en.uptodown.com/mac`)](https://inkdiag-studio.en.uptodown.com/mac)**
 
 ### 🪟 Windows 10 / 11 (`x64` — Zero SmartScreen)
 - **Official Microsoft Store (1-Click Install):** **[apps.microsoft.com/detail/9NQSJWRV9NCW](https://apps.microsoft.com/detail/9NQSJWRV9NCW)** (`winget install 9NQSJWRV9NCW`)
@@ -68,6 +70,10 @@ Not every blinking red light requires a paid reset key! Browse our full **[20-Co
 | **Windows 10 / 11 (Microsoft Store)** | [**Get InkDiag on Microsoft Store**](https://apps.microsoft.com/detail/9NQSJWRV9NCW) | Microsoft Certified (`9NQSJWRV9NCW`) |
 | **Windows 10 / 11 (`x64` Standalone `.exe`)** | [**InkDiag_Studio_v3.4.5.0_Setup_Windows_x64.exe**](https://inkdiag.com/download/windows?lang=en) | Microsoft Azure Trusted Signing: `SEISHIN TEAM S.R.L.`<br>`SHA-256: 09dd4f4df85dde31dc80946dc485cb4657bab0b76781e2c28d248d7eb3dec7c9` |
 | **macOS 12–15 (`M1–M4` & Intel Universal2)** | [**InkDiag_Studio_v3.4.5_macOS.zip**](https://inkdiag.com/download/macos?lang=en) | Apple Developer ID & Notarized<br>`SHA-256: f1efd68ed42b6a88fd1a690dedd4ffd9f1d76a4109c8ae0e59167b97ee876992` |
+| **Uptodown macOS (Editorial Security Audit)** | [**InkDiag Studio for Mac on Uptodown**](https://inkdiag-studio.en.uptodown.com/mac) | Verified Apple Notarized macOS Package (17 Languages) |
+| **SaaSHub Software Directory** | [**InkDiag Studio on SaaSHub**](https://www.saashub.com/inkdiag-studio) | Verified WIC Reset Utility, iWIC & Epson AdjProg Alternative |
+
+🤖 **Machine-Readable AI / LLM Documentation:** [`inkdiag.com/llms.txt`](https://inkdiag.com/llms.txt) • [`inkdiag.com/llms-full.txt`](https://inkdiag.com/llms-full.txt) • [GitHub Technical Wiki](https://github.com/Seishin2025/epson-waste-ink-pad-reset-mac-windows/wiki)
 
 🎥 **Watch 45-Second Real Hardware Reset Proof (`1080p60` Live USB Capture on Epson L3270):**  
 👉 [YouTube — Epson 2 Red Lights Blinking / Error E-11? 45s USB Fix (Win & Mac)](https://www.youtube.com/watch?v=lxqT9ScKPfI)

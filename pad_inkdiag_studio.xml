@@ -66,6 +66,7 @@
       <Primary_Download_URL>https://inkdiag.com/download/windows?lang=en</Primary_Download_URL>
       <Secondary_Download_URL>https://apps.microsoft.com/detail/9NQSJWRV9NCW</Secondary_Download_URL>
       <Additional_Download_URL_1>https://inkdiag.com/download/macos?lang=en</Additional_Download_URL_1>
+      <Additional_Download_URL_2>https://inkdiag-studio.en.uptodown.com/mac</Additional_Download_URL_2>
     </Download_URLs>
   </Web_Info>
 </XML_DIZ_INFO>
